@@ -28,9 +28,10 @@
     <div class="md:col-span-4">
       <p class="font-semibold text-white">{{ __('site.layout.footer.contact_heading') }}</p>
       <ul class="mt-3 space-y-2">
-        <li><a class="hover:text-sunflower" href="mailto:info@mi-recruiting.com">info@mi-recruiting.com</a></li>
-        <li><a class="hover:text-sunflower" href="tel:+4922167058002">+49 221 67058002</a></li>
-        <li>Arthur Gruber Str 74, 71065 Sindelfingen</li>
+        <li><a class="hover:text-sunflower" href="mailto:kontakt@mi-recruiting.com">E-mail: kontakt@mi-recruiting.com</a></li>
+        <li><a class="hover:text-sunflower" href="tel:+4915511311390">TEL: +49 15511311390</a></li>
+        <li><a class="hover:text-sunflower" href="https://wa.me/4915510469603">WhatsApp: +49 15510469603</a></li>
+        <li>{{ __('site.kontakt.labels.address') }}: Arthur-Gruber Str 74 <br> 71065 Sindelfingen</li>
       </ul>
     </div>
   </div>

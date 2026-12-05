@@ -421,7 +421,7 @@ return [
         ],
         'cta' => [
             'title' => 'Contactez-nous – nous serons ravis de vous accompagner.',
-            'text' => 'Web : www.mi-recruiting.com · E-mail : info@mi-recruiting.com · Téléphone : +49 221 67058002',
+            'text' => 'Web : www.mi-recruiting.com · E-mail : info@mi-recruiting.com · Téléphone : +49 15511311390 · WhatsApp : +49 15510469603',
             'primary_label' => 'Nous contacter',
         ],
     ],

@@ -39,7 +39,6 @@
       </div>
       <div class="lg:col-span-6">
         <div class="relative mx-auto max-w-md">
-          <div class="absolute inset-0 translate-x-3 translate-y-3 border-2 border-orange" aria-hidden="true"></div>
           <div class="relative overflow-hidden bg-mist">
             <img src="{{ asset('images/network-hand.jpg') }}" alt="{{ __('site.ueber_uns.intro.image_alt') }}" class="block h-auto w-full" loading="lazy" decoding="async">
           </div>

@@ -29,14 +29,16 @@
     <div class="flex shrink-0 items-center gap-3">
       <div class="flex overflow-hidden rounded-full border border-line text-sm font-semibold" role="group" aria-label="{{ __('site.layout.lang_group_label') }}">
         <a href="{{ route('lang.switch', 'fr') }}"
-           class="langbtn px-3 py-1.5"
-           aria-pressed="{{ app()->isLocale('fr') ? 'true' : 'false' }}">
-          FR
+           class="langbtn flex items-center justify-center px-2.5 py-1.5"
+           aria-pressed="{{ app()->isLocale('fr') ? 'true' : 'false' }}"
+           aria-label="Français">
+          <img src="{{ asset('images/frensh-flah.png') }}" alt="Français" class="h-4 w-6 rounded-[2px] object-cover">
         </a>
         <a href="{{ route('lang.switch', 'de') }}"
-           class="langbtn px-3 py-1.5"
-           aria-pressed="{{ app()->isLocale('de') ? 'true' : 'false' }}">
-          DE
+           class="langbtn flex items-center justify-center px-2.5 py-1.5"
+           aria-pressed="{{ app()->isLocale('de') ? 'true' : 'false' }}"
+           aria-label="Deutsch">
+          <img src="{{ asset('images/germany-flag.png') }}" alt="Deutsch" class="h-4 w-6 rounded-[2px] object-cover">
         </a>
       </div>
 

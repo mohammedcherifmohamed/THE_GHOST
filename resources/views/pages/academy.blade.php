@@ -16,7 +16,6 @@
       </div>
       <div class="rise md:col-span-7">
         <div class="relative">
-          <div class="absolute inset-0 translate-x-3 translate-y-3 border-2 border-sunflower" aria-hidden="true"></div>
           <div class="relative overflow-hidden rounded-2xl bg-mist shadow-[0_30px_60px_-35px_rgba(0,0,0,.75)]">
             <img src="{{ asset('images/classroom.jpg') }}" alt="{{ __('site.academy.hero.image_alt') }}" class="block h-auto w-full" decoding="async">
           </div>

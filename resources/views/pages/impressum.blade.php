@@ -21,7 +21,7 @@
         <p><strong>MI Recruiting</strong></p>
         <p>Rechtsform: Einzelunternehmen<br>Inhaber: Mohammed Selmet<br>Adresse: Arthur Gruber Str 74, 71065 Sindelfingen, Deutschland<br><strong>Wirtschafts-Identifikationsnummer nach § 139c AO:</strong> DE466421080</p>
         <h2>Kontakt</h2>
-        <p>Telefon: +49 221 67058002<br>E-Mail: <a href="mailto:info@mi-recruiting.com">info@mi-recruiting.com</a><br>Website: www.mi-recruiting.com</p>
+        <p>Telefon: +49 15511311390<br>WhatsApp: +49 15510469603<br>E-Mail: <a href="mailto:kontakt@mi-recruiting.com">kontakt@mi-recruiting.com</a><br>Website: www.mi-recruiting.com</p>
         <h2>EU-Streitschlichtung</h2>
         <p>Die Europäische Kommission stellt eine Plattform zur <strong>Online-Streitbeilegung (OS)</strong> bereit: <a href="https://ec.europa.eu/consumers/odr" rel="noopener">https://ec.europa.eu/consumers/odr</a><br>Unsere E-Mail-Adresse finden Sie oben im Impressum.</p>
         <h2>Verbraucherstreitbeilegung / Universalschlichtungsstelle</h2>

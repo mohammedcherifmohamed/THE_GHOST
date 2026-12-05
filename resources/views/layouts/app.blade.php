@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>@yield('title', 'MI Recruiting')</title>
-<link rel="icon" type="image/jpeg" href="{{ asset('images/logo.jpeg') }}">
-<link rel="apple-touch-icon" href="{{ asset('images/logo.jpeg') }}">
+<link rel="icon" type="image/jpeg" href="{{ asset('images/logo2.jpeg') }}">
+<link rel="apple-touch-icon" href="{{ asset('images/logo2.jpeg') }}">
 <meta name="description" content="@yield('meta_description', '')">
 <style>
 @font-face{font-family:'Bricolage Grotesque';src:url('{{ asset('fonts/bricolage-grotesque-latin-wght-normal.woff2') }}') format('woff2');font-weight:200 800;font-display:swap}

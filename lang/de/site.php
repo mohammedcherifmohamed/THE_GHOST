@@ -422,7 +422,7 @@ return [
         ],
         'cta' => [
             'title' => 'Kontaktieren Sie uns – wir freuen uns darauf, Sie zu unterstützen.',
-            'text' => 'Web: www.mi-recruiting.com · E-Mail: info@mi-recruiting.com · Telefon: +49 221 67058002',
+            'text' => 'Web: www.mi-recruiting.com · E-Mail: info@mi-recruiting.com · Telefon: +49 15511311390 · WhatsApp: +49 15510469603',
             'primary_label' => 'Kontakt aufnehmen',
         ],
     ],
@@ -525,7 +525,7 @@ return [
             'phone' => 'Telefon',
             'address' => 'Adresse',
             'hours' => 'Öffnungszeiten',
-            'hours_value' => 'Mo-Fr 08:00 - 17:00',
+            'hours_value' => 'Montag-Freitag 08:00 - 17:00 Uhr',
             'website' => 'Website',
             'academy' => 'Sprachschule',
             'social' => 'Soziale Netzwerke',

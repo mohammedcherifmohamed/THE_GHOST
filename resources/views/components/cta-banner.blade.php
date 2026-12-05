@@ -3,8 +3,8 @@
     'text',
     'primaryLabel',
     'primaryHref' => route('kontakt'),
-    'secondaryLabel' => 'info@mi-recruiting.com',
-    'secondaryHref' => 'mailto:info@mi-recruiting.com',
+    'secondaryLabel' => 'kontakt@mi-recruiting.com',
+    'secondaryHref' => 'mailto:kontakt@mi-recruiting.com',
 ])
 
 <section class="bg-sunflower py-16 sm:py-20">
