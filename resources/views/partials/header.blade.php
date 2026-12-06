@@ -13,9 +13,9 @@
   <div class="mx-auto flex h-16 w-full max-w-[1360px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
     <a href="{{ route('home') }}" class="flex min-w-0 shrink-0 items-center gap-2.5 rounded focus-visible:outline-2 focus-visible:outline-navy" aria-label="MI Recruiting">
       <img src="{{ asset('images/logo2.jpeg') }}" alt="MI Recruiting" class="h-10 w-auto shrink-0 object-contain sm:h-12">
-      <div class="hidden min-w-0 flex-col sm:flex">
-        <span class="whitespace-nowrap font-display text-base font-bold tracking-[0.14em] text-navy sm:text-xl">MI Recruiting</span>
-        <p class="max-w-[230px] text-[10px] leading-snug text-muted sm:text-[11px] min-[1360px]:max-w-none min-[1360px]:whitespace-nowrap">{{ __('site.layout.tagline') }}</p>
+      <div class="hidden min-w-0 flex-col min-[360px]:flex">
+        <span class="whitespace-nowrap font-display text-sm font-bold tracking-[0.12em] text-navy sm:text-xl sm:tracking-[0.14em]">MI Recruiting</span>
+        <p class="max-w-[120px] text-[10px] leading-tight text-muted sm:max-w-[230px] sm:text-[11px] sm:leading-snug min-[1360px]:max-w-none min-[1360px]:whitespace-nowrap">{{ __('site.layout.tagline') }}</p>
       </div>
     </a>
 
