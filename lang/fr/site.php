@@ -120,6 +120,8 @@ return [
                 ['image' => 'images/partner3.jpeg', 'alt' => 'Logo Commerzbank'],
                 ['image' => 'images/parrtner4.jpeg', 'alt' => 'Logo IHK Region Stuttgart'],
                 ['image' => 'images/parrtner5.jpeg', 'alt' => 'Logo BARMER'],
+                ['image' => 'images/parrtner6.jpeg', 'alt' => 'Logo Moay Academy'],
+                ['image' => 'images/parrtner7.jpeg', 'alt' => 'Logo Lingoda'],
             ],
         ],
         'testimonials' => [
