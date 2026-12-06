@@ -9,6 +9,7 @@ return [
         'menu_label' => 'Menü / Menu',
         'lang_group_label' => 'Sprache / Langue',
         'nav' => [
+            'home' => 'Startseite',
             'ueber-uns' => 'Über uns',
             'unternehmen' => 'Für Unternehmen',
             'bewerber' => 'Für Bewerber',
