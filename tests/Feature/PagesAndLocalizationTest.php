@@ -59,7 +59,27 @@ class PagesAndLocalizationTest extends TestCase
 
     public function test_unsupported_locale_returns_not_found(): void
     {
-        $this->get('/lang/es')->assertNotFound();
+        $response = $this->get('/lang/es');
+
+        $response->assertNotFound();
+        $response->assertSee('Seite nicht gefunden');
+    }
+
+    public function test_error_pages_render_with_branded_design(): void
+    {
+        $titles = [
+            400 => 'Ungültige Anfrage',
+            404 => 'Seite nicht gefunden',
+            500 => 'Da ist etwas schiefgelaufen',
+        ];
+
+        foreach ($titles as $code => $title) {
+            $html = view("errors.{$code}")->render();
+
+            $this->assertStringContainsString('MI Recruiting', $html);
+            $this->assertStringContainsString($title, $html);
+            $this->assertStringContainsString('Was können Sie tun?', $html);
+        }
     }
 
     public function test_datenschutz_page_is_only_available_in_german(): void

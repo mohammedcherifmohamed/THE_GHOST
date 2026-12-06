@@ -567,6 +567,29 @@ return [
         'heading' => 'Datenschutzerklärung',
     ],
 
+    'errors' => [
+        'code_400' => 'Fehler 400',
+        'code_404' => 'Fehler 404',
+        'code_500' => 'Fehler 500',
+        'help_title' => 'Was können Sie tun?',
+        'help_text' => 'Gehen Sie zurück zur Startseite oder kontaktieren Sie uns direkt – wir helfen Ihnen gerne weiter.',
+        'contact_heading' => 'Direkter Kontakt',
+        'cta_home' => 'Zur Startseite',
+        'cta_contact' => 'Kontakt aufnehmen',
+        '400' => [
+            'title' => 'Ungültige Anfrage',
+            'text' => 'Die Anfrage konnte nicht verarbeitet werden. Bitte prüfen Sie den Link oder versuchen Sie es erneut.',
+        ],
+        '404' => [
+            'title' => 'Seite nicht gefunden',
+            'text' => 'Die gesuchte Seite existiert nicht oder wurde verschoben. Über die Navigation oder die Startseite finden Sie sicher ans Ziel.',
+        ],
+        '500' => [
+            'title' => 'Da ist etwas schiefgelaufen',
+            'text' => 'Auf unserer Website ist ein unerwarteter Fehler aufgetreten. Bitte versuchen Sie es in wenigen Momenten erneut oder kontaktieren Sie uns direkt.',
+        ],
+    ],
+
     'legal' => [
         'notice' => '',
     ],

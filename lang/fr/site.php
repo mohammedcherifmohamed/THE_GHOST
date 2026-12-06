@@ -568,6 +568,29 @@ return [
         'heading' => 'Datenschutzerklärung',
     ],
 
+    'errors' => [
+        'code_400' => 'Erreur 400',
+        'code_404' => 'Erreur 404',
+        'code_500' => 'Erreur 500',
+        'help_title' => 'Que pouvez-vous faire ?',
+        'help_text' => 'Retournez à la page d\'accueil ou contactez-nous directement – nous vous aiderons avec plaisir.',
+        'contact_heading' => 'Contact direct',
+        'cta_home' => 'Retour à l\'accueil',
+        'cta_contact' => 'Nous contacter',
+        '400' => [
+            'title' => 'Requête invalide',
+            'text' => 'La requête n\'a pas pu être traitée. Veuillez vérifier le lien ou réessayer.',
+        ],
+        '404' => [
+            'title' => 'Page introuvable',
+            'text' => 'La page demandée n\'existe pas ou a été déplacée. Le menu ou la page d\'accueil vous permettra de trouver votre chemin.',
+        ],
+        '500' => [
+            'title' => 'Une erreur est survenue',
+            'text' => 'Une erreur inattendue s\'est produite sur notre site. Veuillez réessayer dans quelques instants ou nous contacter directement.',
+        ],
+    ],
+
     'legal' => [
         'notice' => 'Les mentions légales et la politique de confidentialité sont disponibles uniquement en allemand.',
     ],

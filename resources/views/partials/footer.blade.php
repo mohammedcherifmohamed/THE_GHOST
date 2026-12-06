@@ -43,7 +43,9 @@
     </div>
     <div class="mx-auto flex w-full max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-5 pb-6 text-sm text-white/70 sm:px-8">
       <a class="hover:text-sunflower" href="{{ route('impressum') }}">{{ __('site.layout.footer.legal.impressum') }}</a>
-      <a class="hover:text-sunflower" href="{{ route('datenschutz') }}">{{ __('site.layout.footer.legal.datenschutz') }}</a>
+      @if (Route::has('datenschutz'))
+        <a class="hover:text-sunflower" href="{{ route('datenschutz') }}">{{ __('site.layout.footer.legal.datenschutz') }}</a>
+      @endif
     </div>
   </div>
 </footer>
