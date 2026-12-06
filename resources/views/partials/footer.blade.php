@@ -33,8 +33,9 @@
       <p class="font-semibold text-white">{{ __('site.layout.footer.contact_heading') }}</p>
       <ul class="mt-3 space-y-2">
         <li><a class="hover:text-sunflower" href="tel:+4915511311390">Tel: +49 15511311390</a></li>
-        <li><a class="hover:text-sunflower" href="https://wa.me/4915510469603">+49 15510469603 (WhatsApp)</a></li>
-        <li><a class="hover:text-sunflower" href="mailto:kontakt@mi-recruiting.com">E-mail: kontakt@mi-recruiting.com</a></li>
+        <li class="pl-7"><a class="hover:text-sunflower" href="https://wa.me/4915510469603">+49 15510469603 (WhatsApp)</a></li>
+        <li><a class="hover:text-sunflower" href="mailto:info@mi-recruiting.com">E-mail: info@mi-recruiting.com</a></li>
+        <li>{{ __('site.kontakt.labels.hours') }}: {{ __('site.kontakt.labels.hours_value') }}</li>
       </ul>
     </div>
   </div>

@@ -69,7 +69,7 @@
               </li>
             @endforeach
           </ul>
-          <a class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-navy text-white hover:bg-navy-deep focus-visible:outline-navy mt-7" href="mailto:kontakt@mi-recruiting.com?subject=Bewerbung">kontakt@mi-recruiting.com</a>
+          <a class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-navy text-white hover:bg-navy-deep focus-visible:outline-navy mt-7" href="mailto:info@mi-recruiting.com?subject=Bewerbung">info@mi-recruiting.com</a>
           <p class="mt-5 leading-relaxed text-muted">{{ __('site.bewerber.apply.note') }}</p>
         </div>
       </div>
@@ -83,7 +83,7 @@
       <h2 class="font-display text-3xl font-bold leading-tight tracking-tight text-balance sm:text-4xl">{{ __('site.bewerber.apprenticeship.title') }}</h2>
       <p class="mt-5 text-lg leading-relaxed text-white/85">{{ __('site.bewerber.apprenticeship.p1') }}</p>
       <p class="mt-5 text-lg leading-relaxed text-white/85">{{ __('site.bewerber.apprenticeship.p2') }}</p>
-      <a class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-sunflower text-navy hover:bg-white focus-visible:outline-sunflower mt-8" href="mailto:kontakt@mi-recruiting.com?subject=Bewerbung%20Ausbildung">{{ __('site.bewerber.apprenticeship.cta') }}</a>
+      <a class="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 bg-sunflower text-navy hover:bg-white focus-visible:outline-sunflower mt-8" href="mailto:info@mi-recruiting.com?subject=Bewerbung%20Ausbildung">{{ __('site.bewerber.apprenticeship.cta') }}</a>
     </div>
     <div class="lg:col-span-6">
       <p class="font-display text-xl font-semibold">{{ __('site.bewerber.apprenticeship.list_title') }}</p>

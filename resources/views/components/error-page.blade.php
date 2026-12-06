@@ -37,7 +37,7 @@
         <dl class="mt-4">
           <div class="border-t border-line py-4">
             <dt class="text-sm font-semibold text-muted">{{ __('site.kontakt.labels.email') }}</dt>
-            <dd class="mt-1 text-lg font-medium text-ink"><a class="text-raspberry underline" href="mailto:kontakt@mi-recruiting.com">kontakt@mi-recruiting.com</a></dd>
+            <dd class="mt-1 text-lg font-medium text-ink"><a class="text-raspberry underline" href="mailto:info@mi-recruiting.com">info@mi-recruiting.com</a></dd>
           </div>
           <div class="border-t border-line py-4">
             <dt class="text-sm font-semibold text-muted">{{ __('site.kontakt.labels.phone') }}</dt>

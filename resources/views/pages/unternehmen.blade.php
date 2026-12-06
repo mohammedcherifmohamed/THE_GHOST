@@ -111,7 +111,7 @@
       <div class="lg:col-span-5">
         <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight tracking-tight text-navy text-balance">{{ __('site.unternehmen.inquiry.title') }}</h2>
         <p class="text-lg leading-relaxed text-ink mt-4">{{ __('site.unternehmen.inquiry.text') }}</p>
-        <p class="mt-6 text-lg font-semibold">{{ __('site.unternehmen.inquiry.email_label') }} <a class="text-raspberry underline" href="mailto:kontakt@mi-recruiting.com">kontakt@mi-recruiting.com</a></p>
+        <p class="mt-6 text-lg font-semibold">{{ __('site.unternehmen.inquiry.email_label') }} <a class="text-raspberry underline" href="mailto:info@mi-recruiting.com">info@mi-recruiting.com</a></p>
       </div>
       <div class="lg:col-span-7">
         <x-mail-form prefix="u" />

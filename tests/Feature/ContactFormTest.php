@@ -35,7 +35,7 @@ class ContactFormTest extends TestCase
             $response->assertSee('name="_token"', false);
             $response->assertSee('name="hp_contact_note"', false);
             $response->assertDontSee('name="privacy"', false);
-            $response->assertDontSee('/datenschutz', false);
+            $response->assertDontSee('type="checkbox"', false);
         }
     }
 

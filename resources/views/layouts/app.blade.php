@@ -112,8 +112,61 @@ main a.inline-flex.bg-sunflower{animation:mf-pulse 3.6s ease-out infinite}
 
 <script>
 (function(){
-  var mb=document.getElementById('menu-btn'),menu=document.getElementById('menu');
-  if(mb&&menu){mb.addEventListener('click',function(){var open=menu.classList.toggle('hidden')===false;mb.setAttribute('aria-expanded',String(open));});}
+  var mb=document.getElementById('menu-btn'),menu=document.getElementById('menu'),nav=document.getElementById('primary-nav');
+
+  function closeMenu(){
+    if(!menu) return;
+    menu.classList.add('hidden');
+    if(mb) mb.setAttribute('aria-expanded','false');
+  }
+
+  if(mb&&menu){
+    mb.addEventListener('click',function(){
+      var open=menu.classList.toggle('hidden')===false;
+      mb.setAttribute('aria-expanded',String(open));
+    });
+  }
+
+  if(nav&&mb&&menu){
+    var navLinks=Array.prototype.slice.call(nav.querySelectorAll('[data-priority-link]'));
+    var total=navLinks.length;
+    var desktop=window.matchMedia('(min-width: 1024px)');
+
+    function fitCount(){
+      navLinks.forEach(function(a){a.classList.remove('hidden');});
+      var gap=parseFloat(getComputedStyle(nav).columnGap)||0;
+      var widths=navLinks.map(function(a){return a.getBoundingClientRect().width;});
+      var available=nav.clientWidth;
+      var used=widths.reduce(function(sum,w){return sum+w;},0)+gap*Math.max(0,total-1);
+      var count=total;
+      while(count>0&&used>available+1){
+        used-=widths[count-1]+(count>1?gap:0);
+        count--;
+      }
+      return count;
+    }
+
+    function layoutNav(){
+      var visible=0;
+      if(desktop.matches){
+        mb.classList.add('hidden');
+        visible=fitCount();
+        if(visible<total){
+          mb.classList.remove('hidden');
+          visible=fitCount();
+        }
+      }
+      navLinks.forEach(function(a,i){a.classList.toggle('hidden',i>=visible);});
+      mb.classList.toggle('hidden',visible>=total);
+      if(visible>=total) closeMenu();
+    }
+
+    layoutNav();
+    window.addEventListener('resize',layoutNav);
+    window.addEventListener('load',layoutNav);
+    if(document.fonts&&document.fonts.ready){document.fonts.ready.then(layoutNav);}
+  }
+
   var y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();
 
   var formStrings={{ Js::from(__('site.layout.form_strings')) }};

@@ -63,7 +63,7 @@
         <p>Wir weisen darauf hin, dass die Datenübertragung im Internet (z. B. bei der Kommunikation per E-Mail) Sicherheitslücken aufweisen kann. Ein lückenloser Schutz der Daten vor dem Zugriff durch Dritte ist nicht möglich.</p>
         <h3>Hinweis zur verantwortlichen Stelle</h3>
         <p>Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:</p>
-        <p><strong>Mohammed SELMET</strong><br>Adresse: Arthur Gruber Str 74, 71065 Sindelfingen<br>Telefon: <a href="tel:+4915511311390">+49 15511311390</a><br>E-Mail: <a href="mailto:kontakt@mi-recruiting.com">kontakt@mi-recruiting.com</a></p>
+        <p><strong>Mohammed SELMET</strong><br>Adresse: Arthur Gruber Str 74, 71065 Sindelfingen<br>Telefon: <a href="tel:+4915511311390">+49 15511311390</a><br>E-Mail: <a href="mailto:info@mi-recruiting.com">info@mi-recruiting.com</a></p>
         <p>Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten entscheidet.</p>
         <h3>Speicherdauer</h3>
         <p>Soweit innerhalb dieser Datenschutzerklärung keine speziellere Speicherdauer genannt wurde, verbleiben Ihre personenbezogenen Daten bei uns, bis der Zweck für die Datenverarbeitung entfällt. Wenn Sie ein berechtigtes Löschersuchen geltend machen oder eine Einwilligung zur Datenverarbeitung widerrufen, werden Ihre Daten gelöscht, sofern wir keine anderen rechtlich zulässigen Gründe für die Speicherung haben (z. B. steuer- oder handelsrechtliche Aufbewahrungsfristen); in letzterem Fall erfolgt die Löschung nach Wegfall dieser Gründe.</p>
