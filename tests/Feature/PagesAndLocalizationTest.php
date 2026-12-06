@@ -19,6 +19,7 @@ class PagesAndLocalizationTest extends TestCase
             'kontakt' => ['/kontakt', 'Nachricht senden'],
             'kontakt-danke' => ['/kontakt/danke', 'Vielen Dank für Ihre Nachricht!'],
             'impressum' => ['/impressum', 'Angaben gemäß § 5 DDG'],
+            'datenschutz' => ['/datenschutz', 'Datenschutzerklärung'],
         ];
     }
 
@@ -61,9 +62,14 @@ class PagesAndLocalizationTest extends TestCase
         $this->get('/lang/es')->assertNotFound();
     }
 
-    public function test_datenschutz_page_is_removed(): void
+    public function test_datenschutz_page_is_only_available_in_german(): void
     {
-        $this->get('/datenschutz')->assertNotFound();
+        $response = $this->withSession(['locale' => 'fr'])->get('/datenschutz');
+
+        $response->assertOk();
+        $response->assertSee('<div lang="de"', false);
+        $response->assertSee('Datenschutzerklärung');
+        $response->assertSee('Les mentions légales et la politique de confidentialité sont disponibles uniquement en allemand.');
     }
 
     public function test_active_navigation_link_has_aria_current_page(): void

@@ -10,8 +10,8 @@ return [
         'lang_group_label' => 'Sprache / Langue',
         'nav' => [
             'ueber-uns' => 'Über uns',
-            'unternehmen' => 'Unternehmen',
-            'bewerber' => 'Bewerber',
+            'unternehmen' => 'Für Unternehmen',
+            'bewerber' => 'Für Bewerber',
             'aerzte' => 'Ärzte & Kliniken',
             'academy' => 'Deutsch lernen',
             'kontakt' => 'Kontakt',
@@ -22,12 +22,16 @@ return [
             'contact_heading' => 'Kontakt',
             'follow_us' => 'Folgen Sie uns',
             'pages' => [
-                'unternehmen' => 'Unternehmen',
-                'bewerber' => 'Bewerber',
+                'unternehmen' => 'Für Unternehmen',
+                'bewerber' => 'Für Bewerber',
                 'aerzte' => 'Ärzte & Kliniken',
                 'academy' => 'Deutsch lernen',
                 'ueber-uns' => 'Über uns',
                 'kontakt' => 'Kontakt',
+            ],
+            'legal' => [
+                'impressum' => 'Impressum',
+                'datenschutz' => 'Datenschutz',
             ],
         ],
         'form_strings' => [
@@ -557,7 +561,13 @@ return [
         'heading' => 'Impressum',
     ],
 
+    'datenschutz' => [
+        'title' => 'Datenschutzerklärung – MI Recruiting',
+        'description' => 'Datenschutzerklärung von MI Recruiting: Informationen zur Erhebung, Verarbeitung und Nutzung personenbezogener Daten.',
+        'heading' => 'Datenschutzerklärung',
+    ],
+
     'legal' => [
-        'notice' => null,
+        'notice' => '',
     ],
 ];

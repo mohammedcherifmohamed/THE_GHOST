@@ -10,8 +10,8 @@ return [
         'lang_group_label' => 'Langue',
         'nav' => [
             'ueber-uns' => 'À propos',
-            'unternehmen' => 'Entreprises',
-            'bewerber' => 'Candidats',
+            'unternehmen' => 'Pour les entreprises',
+            'bewerber' => 'Pour les candidats',
             'aerzte' => 'Médecins & cliniques',
             'academy' => 'Moay Academy',
             'kontakt' => 'Contact',
@@ -22,12 +22,16 @@ return [
             'contact_heading' => 'Contact',
             'follow_us' => 'Suivez-nous',
             'pages' => [
-                'unternehmen' => 'Entreprises',
-                'bewerber' => 'Candidats',
+                'unternehmen' => 'Pour les entreprises',
+                'bewerber' => 'Pour les candidats',
                 'aerzte' => 'Médecins & cliniques',
                 'academy' => 'Moay Academy',
                 'ueber-uns' => 'À propos',
                 'kontakt' => 'Contact',
+            ],
+            'legal' => [
+                'impressum' => 'Mentions légales',
+                'datenschutz' => 'Confidentialité',
             ],
         ],
         'form_strings' => [
@@ -558,7 +562,13 @@ return [
         'heading' => 'Impressum',
     ],
 
+    'datenschutz' => [
+        'title' => 'Datenschutzerklärung – MI Recruiting',
+        'description' => 'Datenschutzerklärung de MI Recruiting.',
+        'heading' => 'Datenschutzerklärung',
+    ],
+
     'legal' => [
-        'notice' => 'Les mentions légales sont disponibles uniquement en allemand.',
+        'notice' => 'Les mentions légales et la politique de confidentialité sont disponibles uniquement en allemand.',
     ],
 ];

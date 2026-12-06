@@ -15,6 +15,7 @@ Route::controller(PageController::class)->group(function () {
     Route::get('/kontakt', 'kontakt')->name('kontakt');
     Route::get('/kontakt/danke', 'kontaktDanke')->name('contact.sent');
     Route::get('/impressum', 'impressum')->name('impressum');
+    Route::get('/datenschutz', 'datenschutz')->name('datenschutz');
 });
 
 Route::post('/kontakt', ContactController::class)

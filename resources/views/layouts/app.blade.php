@@ -192,6 +192,7 @@ main a.inline-flex.bg-sunflower{animation:mf-pulse 3.6s ease-out infinite}
   function add(el,delay){
     if(!el||el.nodeType!==1||el.classList.contains('reveal')) return;
     if(el.closest('.rise,.hero-pic')) return;
+    if(el.querySelector('.legal')||el.classList.contains('legal')) return;
     if(el.getBoundingClientRect().height===0) return;
     el.style.transition='none';
     el.classList.add('reveal');

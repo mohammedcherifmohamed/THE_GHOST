@@ -46,6 +46,11 @@ class PageController extends Controller
         return view('pages.impressum');
     }
 
+    public function datenschutz(): View
+    {
+        return view('pages.datenschutz');
+    }
+
     public function kontaktDanke(): View
     {
         return view('pages.kontakt-danke');
