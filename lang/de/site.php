@@ -118,7 +118,6 @@ return [
         ],
         'partners' => [
             'title' => 'Unsere Partner',
-            'subtitle' => 'Renommierte Institutionen und Unternehmen begleiten uns – in Deutschland und in Europa.',
             'dot_label' => 'Bild :index von :total',
             'slides' => [
                 ['image' => 'images/partner1.jpeg', 'alt' => 'Logo IHK'],

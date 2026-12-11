@@ -117,7 +117,6 @@ return [
         ],
         'partners' => [
             'title' => 'Nos partenaires',
-            'subtitle' => 'Des institutions et des entreprises reconnues nous accompagnent en Allemagne et en Europe.',
             'dot_label' => 'Image :index sur :total',
             'slides' => [
                 ['image' => 'images/partner1.jpeg', 'alt' => 'Logo IHK'],

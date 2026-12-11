@@ -104,7 +104,6 @@
 <section class="bg-paper py-16 sm:py-24">
   <div class="mx-auto w-full max-w-6xl px-5 sm:px-8">
     <h2 class="text-center font-display text-4xl font-bold leading-tight tracking-tight text-navy sm:text-5xl">{{ __('site.home.partners.title') }}</h2>
-    <p class="mx-auto mt-4 max-w-2xl text-center text-lg leading-relaxed text-muted">{{ __('site.home.partners.subtitle') }}</p>
   </div>
   @php
     $slides = __('site.home.partners.slides');
